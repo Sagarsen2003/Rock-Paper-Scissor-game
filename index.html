@@ -1,0 +1,44 @@
+<!-- @format -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock 🪨 Paper📃 Seasor ✂️</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Jersey+15&display=swap");
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Rock🪨 Paper📃 Seasor ✂️ Game</h1> 
+     
+      <div class="btn">
+        <a href="" onclick="playRound()">Play Round</a>
+        <a href="" onclick="resetGame()">Reset Game</a>
+      </div>
+
+      <div class="computer">
+        <p>Computers Move 🤖</p>
+        <img id="computer" src="hand-paper.png" alt="computer" />
+      </div>
+
+      <div class="computer">
+        <p>Player Move 🧔‍♂️</p>
+        <img id="player" src="hand-paper.png" alt="player" />
+      </div>
+
+      
+
+      <div id="score">
+        <h2 id="decision"></h2>
+        <h3>Computer Score : <span id="computerScore">0</span></h3>
+        <h3>Player Score : <span id="playerScore">0</span></h3>
+      </div>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>

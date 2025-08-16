@@ -1,0 +1,69 @@
+/** @format */
+
+html {
+background: radial-gradient(circle, rgba(34,193,195,1) 0%, rgba(253,187,45,1) 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 100%;
+  margin-top: 100px;
+  text-align: center;
+  font-family: "Jersey 15", sans-serif;
+  font-weight: 200;
+  font-size: 20px;
+  font-style: normal;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-size: 1.5rem;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 50px;
+}
+.btn a {
+  background-color: red;
+  padding: 5px;
+  color: white;
+  border-radius: 8px;
+  border: 2px solid black;
+  font-family: "Jersey 15", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.btn a:hover {
+  color: brown;
+  background-color: antiquewhite;
+  transition: 1s;
+}
+
+.computer {
+  display: inline-block;
+  text-align: center;
+}
+.computer h1 {
+  font-size: 2rem;
+}
+.computer img {
+  padding: 20px;
+}
+img {
+  width: 80%;
+}
+
+#decision {
+  margin-left: 50px;
+  padding: 20px;
+}
+#score {
+  padding: 20px;
+  margin-left: 40px;
+}
