@@ -1,11 +1,16 @@
 <div align="center">
 
+<img src="./logo.png" alt="Rock Paper Scissors Logo" width="88" />
+
 # Rock 🪨 Paper 📃 Scissors ✂️ Game
 
 **Interactive Browser-Based Rock-Paper-Scissors Arcade Game with Live Score Tracking, Instant Round Resolution, and Responsive Retro UI**
 
 Built with vanilla **HTML5**, **CSS3**, and **JavaScript** — featuring one-click move controls, uniform random computer opponent logic, instant outcome banners, tie & round counters, and zero-reload state resets.
 
+### [Live Demo — Play Rock Paper Scissors](https://sagarsen2003.github.io/Rock-Paper-Scissor-game/)
+
+[![Live Site](https://img.shields.io/badge/LIVE_DEMO-Rock_Paper_Scissors-10B981?style=for-the-badge&logo=githubpages&logoColor=white)](https://sagarsen2003.github.io/Rock-Paper-Scissor-game/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -18,8 +23,9 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 
 ## Demo
 
-### Interactive Gameplay Walkthrough
+### Live Working Site & Gameplay Walkthrough
 
+> **Live Website:** https://sagarsen2003.github.io/Rock-Paper-Scissor-game/  
 > Live capture of playing consecutive rounds (**Rock**, **Paper**, **Scissors**), updating **Player Score**, **Computer Score**, **Rounds Played**, and **Ties** in place without reloading the page, followed by a clean **Reset Game** action.
 
 <div align="center">
@@ -122,6 +128,9 @@ flowchart TD
 
 ```text
 Rock-Paper-Scissor-game/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml                 # GitHub Pages CI/CD deploy workflow
 ├── docs/
 │   ├── demo/
 │   │   └── gameplay-demo.gif          # Animated multi-round & reset walkthrough
@@ -131,10 +140,13 @@ Rock-Paper-Scissor-game/
 │       ├── 03-computer-wins.png       # Computer win state
 │       ├── 04-game-tied.png           # Tied round state
 │       └── 05-mobile-responsive.png   # Mobile viewport capture (390×844)
+├── favicon.ico                        # Browser tab icon (32×32 ICO)
+├── favicon-32x32.png                  # Browser tab icon (32×32 PNG)
+├── logo.png                           # Custom arcade emblem & Apple touch icon
 ├── hand-paper.png                     # Hand icon for Paper & default ready state
 ├── rock-and-roll.png                  # Hand icon for Rock
 ├── scissors.png                       # Hand icon for Scissors
-├── index.html                         # Game markup, arena cards, buttons & scoreboard
+├── index.html                         # Game markup, favicon links, arena & scoreboard
 ├── style.css                          # Radial theme, arcade buttons, animations & media queries
 ├── index.js                           # Game rules, round handler, DOM updates & reset logic
 └── README.md                          # Project documentation, demo & working guide
@@ -168,5 +180,6 @@ Then open `http://localhost:8000` in your browser (or simply double-click `index
 
 **Sagar Sengupta**
 - GitHub: [@Sagarsen2003](https://github.com/Sagarsen2003)
+- Live App: [sagarsen2003.github.io/Rock-Paper-Scissor-game](https://sagarsen2003.github.io/Rock-Paper-Scissor-game/)
 
 *Built with vanilla HTML5, CSS3, and JavaScript.*
